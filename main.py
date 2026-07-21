@@ -1,1 +1,3 @@
-print(1+4)
+a = input(int())
+b = input(int())
+print(a + b)
