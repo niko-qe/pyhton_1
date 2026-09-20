@@ -1,6 +1,4 @@
-a = input(int())
-b = input(int())
-print(a + b)
-print(a - b)
-print ( b)
-print(a 
+print("Hello World")
+a = int(input())
+b = int(input())
+print(a+b)
