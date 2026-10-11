@@ -1,4 +1,3 @@
-print("Hello World")
-a = int(input())
-b = int(input())
-print(a+b)
+txt = "Лучшие вещи в жизни бесплатны!"
+if "дорого" not in txt:
+  print("Да, 'дорого' НЕ присутствует.")
